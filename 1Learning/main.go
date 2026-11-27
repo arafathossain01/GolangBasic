@@ -1,16 +1,11 @@
-package main // every go program is a part of package. main is a package.
+package main 
 
 import (
 	"custom.com/mathlib" // import custom package.
-	"fmt"                //import the fmt from the main package.
+	"fmt"                
 )
 
 func main() {
-
-	/*---------if else & switch case----------*/
-	ifelse()
-	SwitchCase()
-
 	/*------- Package Scope -------*/
 	num := 10
 	num2 := 20
