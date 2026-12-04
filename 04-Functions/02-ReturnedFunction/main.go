@@ -14,6 +14,10 @@ func work(num1 int, num2 int) (int, int) { // num1 , num2 --> parameters
 	return mul, div
 }
 
+func init() {
+	fmt.Println("This is init function and it call first.")
+}
+
 func main() {
 	result := add(10, 20) // 10,20 --> argument
 
