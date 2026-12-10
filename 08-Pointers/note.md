@@ -1,4 +1,8 @@
-<h2 align="center">Pointer</h2>
+<p align="center" style="font-size:30px"><b>Chapter-07</b></p>
+
+---
+
+<p align="center" style="font-size:28px">GO Pointers</p>
 
 Pointer হলো এমন একটি variable, যেটি সরাসরি কোনো value store না করে অন্য একটি variable-এর memory address store করে। অর্থাৎ pointer-এর মাধ্যমে আমরা কোনো variable কোথায় memory-তে রাখা আছে সেই address জানতে এবং সেই address ব্যবহার করে মূল variable-এর value access বা পরিবর্তন করতে পারি। 
 
