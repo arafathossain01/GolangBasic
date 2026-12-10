@@ -1,4 +1,8 @@
-<h1 align="center">Structure</h1>
+<p align="center" style="font-size:30px"><b>Chapter-05</b></p>
+
+---
+
+<p align="center" style="font-size:28px">GO Structure</p>
 
 Structure হোল একটি user define variable, যেখানে অনেকগুলা আলাদা আলাদা type এর variable কে একটা struct এ রাখা যায়, এবং use করা যায়। structure একটা **read only variable** তাই এইটা compile phase এ code segment এ বসে যায়। struct এর variable use করতে হলে আলাদা করে instance  or object বানাতে হয়। 
 
