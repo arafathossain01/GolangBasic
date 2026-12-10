@@ -1,3 +1,9 @@
+<p align="center" style="font-size:30px"><b>Chapter-04</b></p>
+
+---
+
+<p align="center" style="font-size:28px">GO Closure</p>
+
 ```go
 package main
 
