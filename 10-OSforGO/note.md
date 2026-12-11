@@ -102,8 +102,35 @@ Function call চললে তার সব তথ্য (variable, return addre
 
 **Base Pointer (BP):** একটা নির্দিষ্ট function call-এর জন্য স্ট্যাক ফ্রেমের একটা fixed reference point ধরে রাখে। 
 
+--- 
+
+<h3 align="center">Stack Pointer and Base Pointer Works</h3>
+
+<div>
+<img src="./images/ram_memory_layout_1.png">
+<p align="center"><em>SP and BP</em></p>
+</div>
+
+SP stack এর একদম top address কে point করে রাখে (132). যখন function এ value push হয় SP ধিরে ধিরে কমতে থাকে(বামে সরে আসে), একটা করে value stack এ push হলেই stack সামনে আগাইতে থাকে আর SP current address কে পয়েন্ট করতে থাকে এবং register set এ থাকা SP update হইতে থাকে। যখন stack থেকে value pop হতে থাকে তখন SP এর মান বাড়তে থাকে (ডানে সরে যায়)। BP initially প্রথম SP কে point কইরা রাখে কিন্তু নতুন function stack এ না আসা পর্যন্ত BP update হয় নাহ। যখন নতুন function stack এ push হয় তখন BP ওই নতুন function এর একটা ঘর এ আগের BP এর address নিয়ে রাখে।
+
+<div>
+<img src="./images/ram_memory_layout_2.png">
+<p align="center"><em>SP and BP</em></p>
+</div>
+
+যখন function এর কাজ শেষ হয়ে যায় তখন stack থেকে function এর value গুলা ধিরে ধিরে pop হতে থাকে একটা সময় পুরা function তাই pop হয়ে যায় এবং BP আগের address দিয়ে আগের function এ নিয়ে যেতে সাহায্য করে porgram কে। যখন program আগের জায়গায় যায় তখন BP old BP এর address টাতে ফিরে যাবে এবং register set এর BP register update হয়ে old address টা রাখবে। যখন কোন value খুজা লাগে তখন BP এর address ওই value বা variable এর address এর সাথে বারিয়ে কমিয়ে value খুঁজে বের করে। return address এর কাজ হোলো function শেষ হলে কোথায় যাবে program সেইটা point করে রাখা। এভাবে SP BP কাজ করে।  
+
+---
+
 <h3 align="center"> CPU working process </h3>
 
+<div>
+<img src="./images/cpu_memory_flow.png">
+<p align="center"><em>CPU Working Process</em></p>
+</div>
+
 CPU-এর ভিতরে থাকা **Program Counter (PC)** register পরবর্তী যে instruction execute করতে হবে, সেই instruction-এর memory address ধরে রাখে। PC-এর address অনুযায়ী CPU RAM থেকে সেই instruction fetch করে। Fetch করা instruction CPU-এর Instruction Register (IR)-এ রাখা হয়। এরপর Control Unit IR-এর instruction দেখে বুঝে নেয় কী operation করতে হবে এবং CPU-এর বিভিন্ন অংশকে প্রয়োজনীয় control signal দেয়। যদি arithmetic বা logical operation হয়, তাহলে প্রয়োজনীয় data register-এ নিয়ে ALU সেই operation করে। ALU-এর result আবার কোনো CPU register-এ রাখা হয়, অথবা প্রয়োজন অনুযায়ী memory-তে store করা হয়। এরপর PC পরবর্তী instruction-এর address দেয় এবং আবার একই Fetch → Decode → Execute cycle চলতে থাকে। 
+
+---
 
 <p align="center" style="font-size:30px">Fundamental of Operating System</p>
